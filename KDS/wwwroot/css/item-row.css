@@ -56,11 +56,14 @@
 	font-weight: 700;
 }
 
-.order-item-row-protein {
+.order-item-row-protein{
 	width: 100%;
 	max-width: 344px;
-	color: var(--text-muted);
-	font-weight: 400;
+	color: blue; 
+	font-weight: 400; 
+	font-size: 21px;
+	font-style: italic; 
+	
 }
 
 /* done */

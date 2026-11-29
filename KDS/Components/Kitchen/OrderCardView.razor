@@ -39,9 +39,7 @@
         </div>
     </header>
 
-    <div class="order-card-progress">
-        <div class="order-card-container1" style="width: @(pct)%"></div>
-    </div>
+    
 
     @if (!string.IsNullOrWhiteSpace(Order.customer) || !string.IsNullOrWhiteSpace(Order.note))
     {
@@ -57,8 +55,6 @@
         </div>
     }
 
-    <button class="order-card-btn hover-dark text1" title="@(complete ? "Mark all items not done" : "Mark all items done")"
-            @onclick="() => Kitchen.ToggleAll(Order.id)">@done/@total</button>
 
     <div class="order-card-container2">
         @for (int i = 0; i < Order.items.Count; i++)
